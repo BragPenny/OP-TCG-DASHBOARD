@@ -1520,6 +1520,14 @@
     "stores": {}
   },
   {
+    "id": "JEWELRY-BONNEY-GIFT-COLLECTION-ONE-PIECE",
+    "name": "Jewelry Bonney (Gift Collection -ONE PIECE Heroines- Set) (OP12-118) - One Piece Promotion Cards Foil",
+    "set": "OP-12",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
     "id": "KOALA-GIFT-COLLECTION-ONE-PIECE-HEROINES",
     "name": "Koala (Gift Collection -ONE PIECE Heroines- Set) (EB03-042) - One Piece Promotion Cards Foil",
     "set": "EB-03",
@@ -2967,9 +2975,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "SPECIAL-HOLLOW-EB05-049-EXTRA-BOOSTER-ON",
