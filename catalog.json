@@ -1520,6 +1520,14 @@
     "stores": {}
   },
   {
+    "id": "NAMI-GIFT-COLLECTION-ONE-PIECE-HEROINES-",
+    "name": "Nami (Gift Collection -ONE PIECE Heroines- Set) (EB03-006) - One Piece Promotion Cards Foil",
+    "set": "EB-03",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
     "id": "NICO-ROBIN-GIFT-COLLECTION-ONE-PIECE-HER",
     "name": "Nico Robin (Gift Collection -ONE PIECE Heroines- Set) (P-111) - One Piece Promotion Cards Foil",
     "set": "Unknown",
@@ -2188,7 +2196,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 95.0
+      "The Big Bang Shop": 110.0
     }
   },
   {
