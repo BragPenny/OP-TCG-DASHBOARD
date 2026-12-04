@@ -1520,6 +1520,16 @@
     "stores": {}
   },
   {
+    "id": "STEVEN-JOHN-WARD-MEET-THE-ACTOR-DRACULE-",
+    "name": "Steven John Ward: Meet the Actor (Dracule Mihawk, One Piece)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 500.0
+    }
+  },
+  {
     "id": "JAZZARA-JASLYN-MEET-THE-ACTRESS-MISS-VAL",
     "name": "Jazzara Jaslyn: Meet the Actress (Miss Valentine / Mikita, One Piece)",
     "set": "Unknown",
@@ -2293,9 +2303,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 630.0
-    }
+    "stores": {}
   },
   {
     "id": "BABY-5-ALTERNATE-ART-EB05-004-EXTRA-BOOS",
@@ -2304,7 +2312,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 185.0
+      "The Big Bang Shop": 200.0
     }
   },
   {
@@ -2314,7 +2322,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 950.0
+      "The Big Bang Shop": 1125.0
     }
   },
   {
@@ -2399,9 +2407,7 @@
     "set": "OP-13",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 70.0
-    }
+    "stores": {}
   },
   {
     "id": "NAMI-055-KENTARO-YABUKI-EB05-055-EXTRA-B",
@@ -2570,7 +2576,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 3910.0
+      "The Big Bang Shop": 3780.0
     }
   },
   {
@@ -2905,9 +2911,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 325.0
-    }
+    "stores": {}
   },
   {
     "id": "PERONA-ALTERNATE-ART-EB05-043-EXTRA-BOOS",
@@ -2960,7 +2964,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 3290.0
+      "The Big Bang Shop": 3000.0
     }
   },
   {
@@ -2970,7 +2974,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 230.0
+      "The Big Bang Shop": 210.0
     }
   },
   {
@@ -2995,9 +2999,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 415.0
-    }
+    "stores": {}
   },
   {
     "id": "SHACHI-PENGUIN-CS-26-27-CELEBRATION-PACK",
@@ -3600,7 +3602,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 15.0
+      "The Big Bang Shop": 10.0
     }
   },
   {
