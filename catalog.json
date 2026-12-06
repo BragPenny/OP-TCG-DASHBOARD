@@ -1,5 +1,35 @@
 [
   {
+    "id": "ONE-PIECE-CARD-GAME-THE-DOMINANCE-OF-A-G",
+    "name": "One Piece Card Game: The Dominance of a God (Op-18) | Booster Pack",
+    "set": "OP-18",
+    "category": "sealed",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 185.0
+    }
+  },
+  {
+    "id": "ONE-PIECE-CARD-GAME-EXTRA-BOOSTER-HEROIN",
+    "name": "One Piece Card Game: Extra Booster - Heroines Vol.2 (EB-05) | Booster Pack",
+    "set": "EB-05",
+    "category": "sealed",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 190.0
+    }
+  },
+  {
+    "id": "ONE-PIECE-TCG-HEROINES-GIFT-COLLECTION",
+    "name": "ONE PIECE TCG: Heroines Gift Collection",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 1699.0
+    }
+  },
+  {
     "id": "ONE-PIECE-CARD-GAME-MINI-TIN-TS-03-HANCO",
     "name": "One Piece Card Game: Mini Tin (TS-03) | Hancock 2",
     "set": "Unknown",
@@ -2638,7 +2668,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 295.0
+      "The Big Bang Shop": 390.0
     }
   },
   {
@@ -3679,9 +3709,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 499.0
-    }
+    "stores": {}
   },
   {
     "id": "MERMAID-CAFE-DANCERS-EB05-017-EXTRA-BOOS",
