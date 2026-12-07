@@ -26,7 +26,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 1699.0
+      "Level Up Store": 1649.0
     }
   },
   {
@@ -262,7 +262,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 650.0
+      "Level Up Store": 549.0
     }
   },
   {
@@ -272,7 +272,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 650.0
+      "Level Up Store": 499.0
     }
   },
   {
@@ -282,7 +282,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 550.0
+      "Level Up Store": 399.0
     }
   },
   {
@@ -292,7 +292,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 600.0
+      "Level Up Store": 399.0
     }
   },
   {
@@ -302,7 +302,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 500.0
+      "Level Up Store": 399.0
     }
   },
   {
@@ -312,7 +312,7 @@
     "category": "sealed",
     "globalUsd": 0,
     "stores": {
-      "Level Up Store": 600.0
+      "Level Up Store": 399.0
     }
   },
   {
@@ -2349,9 +2349,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 200.0
-    }
+    "stores": {}
   },
   {
     "id": "JEWELRY-BONNEY-100-HEROINE-LEADER-OP13-1",
@@ -2974,7 +2972,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 590.0
+      "The Big Bang Shop": 570.0
     }
   },
   {
