@@ -1555,7 +1555,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 265.0
+    }
   },
   {
     "id": "STEVEN-JOHN-WARD-MEET-THE-ACTOR-DRACULE-",
@@ -1887,7 +1889,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 45.0
+    }
   },
   {
     "id": "SAINT-CHARLOS-FINALIST-CARD-SET-VOL-1-OP",
@@ -2067,7 +2071,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 35.0
+    }
   },
   {
     "id": "SHANKS-CS-26-27-EVENT-PACK-FINALIST-VER-",
@@ -2091,7 +2097,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 90.0
+    }
   },
   {
     "id": "KOUZUKI-HIYORI-CS-26-27-CELEBRATION-PACK",
@@ -2147,7 +2155,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 90.0
+    }
   },
   {
     "id": "SCOPPER-GABAN-CS-26-27-FINALIST-CARD-SET",
@@ -2171,7 +2181,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 80.0
+    }
   },
   {
     "id": "TRAFALGAR-LAW-CS-26-27-EVENT-PACK-FINALI",
@@ -2203,7 +2215,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 65.0
+    }
   },
   {
     "id": "TASHIGI-FINALIST-CARD-SET-VOL-1-OP10-032",
@@ -2275,7 +2289,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 80.0
+    }
   },
   {
     "id": "TSURU-CS-26-27-CELEBRATION-PACK-OP06-051",
@@ -2307,7 +2323,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 160.0
+    }
   },
   {
     "id": "NEFELTARI-VIVI-PIRATES-PARTY-2026-VOL-4-",
@@ -2333,7 +2351,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 385.0
+    }
   },
   {
     "id": "DON-CARD-ALTERNATE-ART-GOLD-EXTRA-BOOSTE",
@@ -2341,7 +2361,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 625.0
+    }
   },
   {
     "id": "BABY-5-ALTERNATE-ART-EB05-004-EXTRA-BOOS",
@@ -2368,7 +2390,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 320.0
+      "The Big Bang Shop": 295.0
     }
   },
   {
@@ -2394,7 +2416,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 910.0
+      "The Big Bang Shop": 870.0
     }
   },
   {
@@ -2451,7 +2473,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 890.0
+    }
   },
   {
     "id": "NICO-ROBIN-010-SUPER-LEADER-ALTERNATE-AR",
@@ -2506,14 +2530,12 @@
     "stores": {}
   },
   {
-    "id": "O-ROBI-033-EB05-033-EXTRA-BOOSTER-ONE-PI",
-    "name": "O-Robi (033) (EB05-033) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+    "id": "NICO-ROBIN-033-EB05-033-EXTRA-BOOSTER-ON",
+    "name": "Nico Robin (033) (EB05-033) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "ULTI-EB05-032-EXTRA-BOOSTER-ONE-PIECE-HE",
@@ -2553,7 +2575,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 110.0
+    }
   },
   {
     "id": "CHARLOTTE-PRALINE-EB05-053-EXTRA-BOOSTER",
@@ -2631,7 +2655,9 @@
     "set": "EB-05",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 5999.0
+    }
   },
   {
     "id": "SHIRAHOSHI-ALTERNATE-ART-EB05-014-EXTRA-",
@@ -2649,7 +2675,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 175.0
+    }
   },
   {
     "id": "YAMATO-ALTERNATE-ART-EB05-046-EXTRA-BOOS",
@@ -2657,7 +2685,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 675.0
+    }
   },
   {
     "id": "SUGAR-ALTERNATE-ART-EB05-034-EXTRA-BOOST",
@@ -2947,7 +2977,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 365.0
+    }
   },
   {
     "id": "PERONA-ALTERNATE-ART-EB05-043-EXTRA-BOOS",
@@ -2963,7 +2995,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 825.0
+    }
   },
   {
     "id": "BOA-HANCOCK-028-ALTERNATE-ART-EB05-028-E",
@@ -3033,7 +3067,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 385.0
+    }
   },
   {
     "id": "SHACHI-PENGUIN-CS-26-27-CELEBRATION-PACK",
@@ -3066,7 +3102,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 6555.0
+      "The Big Bang Shop": 6930.0
     }
   },
   {
@@ -3135,7 +3171,9 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 725.0
+    }
   },
   {
     "id": "FULLALEAD-TOURNAMENT-PACK-2026-VOL-4-OP0",
