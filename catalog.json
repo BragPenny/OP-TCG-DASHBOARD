@@ -2999,9 +2999,7 @@
     "set": "OP-17",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 3000.0
-    }
+    "stores": {}
   },
   {
     "id": "BLACK-MARIA-ALTERNATE-ART-EB05-037-EXTRA",
@@ -3077,9 +3075,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 3250.0
-    }
+    "stores": {}
   },
   {
     "id": "I-CHOOSE-TO-OPEN-THIS-COUNTRY-TO-THE-WOR",
