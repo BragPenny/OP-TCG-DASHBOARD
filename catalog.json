@@ -993,9 +993,7 @@
     "set": "Unknown",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "Level Up Store": 239.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-CARD-GAME-OFFICIAL-PLAYMAT-LIM",
@@ -1887,9 +1885,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 45.0
-    }
+    "stores": {}
   },
   {
     "id": "SAINT-CHARLOS-FINALIST-CARD-SET-VOL-1-OP",
@@ -2069,9 +2065,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 35.0
-    }
+    "stores": {}
   },
   {
     "id": "SHANKS-CS-26-27-EVENT-PACK-FINALIST-VER-",
@@ -2095,9 +2089,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 90.0
-    }
+    "stores": {}
   },
   {
     "id": "KOUZUKI-HIYORI-CS-26-27-CELEBRATION-PACK",
@@ -2153,9 +2145,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 90.0
-    }
+    "stores": {}
   },
   {
     "id": "SCOPPER-GABAN-CS-26-27-FINALIST-CARD-SET",
@@ -2376,7 +2366,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 1125.0
+      "The Big Bang Shop": 1150.0
     }
   },
   {
@@ -2571,9 +2561,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 110.0
-    }
+    "stores": {}
   },
   {
     "id": "CHARLOTTE-PRALINE-EB05-053-EXTRA-BOOSTER",
@@ -2632,7 +2620,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 3780.0
+      "The Big Bang Shop": 3830.0
     }
   },
   {
@@ -3038,7 +3026,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 210.0
+      "The Big Bang Shop": 160.0
     }
   },
   {
@@ -3168,7 +3156,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 725.0
+      "The Big Bang Shop": 560.0
     }
   },
   {
@@ -3668,7 +3656,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 10.0
+      "The Big Bang Shop": 15.0
     }
   },
   {
