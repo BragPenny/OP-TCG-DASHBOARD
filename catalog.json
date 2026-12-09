@@ -25,9 +25,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "Level Up Store": 1649.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-CARD-GAME-MINI-TIN-TS-03-HANCO",
@@ -2215,9 +2213,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 65.0
-    }
+    "stores": {}
   },
   {
     "id": "TASHIGI-FINALIST-CARD-SET-VOL-1-OP10-032",
@@ -2996,7 +2992,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 825.0
+      "The Big Bang Shop": 785.0
     }
   },
   {
