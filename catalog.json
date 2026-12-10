@@ -2170,7 +2170,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 80.0
+      "The Big Bang Shop": 55.0
     }
   },
   {
@@ -2275,9 +2275,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 80.0
-    }
+    "stores": {}
   },
   {
     "id": "TSURU-CS-26-27-CELEBRATION-PACK-OP06-051",
@@ -2309,9 +2307,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 160.0
-    }
+    "stores": {}
   },
   {
     "id": "NEFELTARI-VIVI-PIRATES-PARTY-2026-VOL-4-",
@@ -2337,9 +2333,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 385.0
-    }
+    "stores": {}
   },
   {
     "id": "DON-CARD-ALTERNATE-ART-GOLD-EXTRA-BOOSTE",
@@ -2347,9 +2341,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 625.0
-    }
+    "stores": {}
   },
   {
     "id": "BABY-5-ALTERNATE-ART-EB05-004-EXTRA-BOOS",
@@ -2650,7 +2642,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 150.0
+      "The Big Bang Shop": 115.0
     }
   },
   {
@@ -2670,7 +2662,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 675.0
+      "The Big Bang Shop": 635.0
     }
   },
   {
@@ -3051,9 +3043,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 385.0
-    }
+    "stores": {}
   },
   {
     "id": "SHACHI-PENGUIN-CS-26-27-CELEBRATION-PACK",
