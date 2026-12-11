@@ -1,5 +1,25 @@
 [
   {
+    "id": "FUNKO-POP-ONE-PIECE-BON-CLAY-SPECIAL-EDI",
+    "name": "FUNKO POP!: One Piece - Bon Clay (Special Edition) (CHASE)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 1299.0
+    }
+  },
+  {
+    "id": "FUNKO-POP-PREMIUM-ONE-PIECE-MONKEY-D-LUF",
+    "name": "FUNKO POP! PREMIUM: One Piece - Monkey D. Luffy (Gum Gum Gatling) (Special Edition)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 599.0
+    }
+  },
+  {
     "id": "ONE-PIECE-CARD-GAME-THE-DOMINANCE-OF-A-G",
     "name": "One Piece Card Game: The Dominance of a God (Op-18) | Booster Pack",
     "set": "OP-18",
@@ -1546,13 +1566,33 @@
     "stores": {}
   },
   {
+    "id": "DZNR-COLLECTOR-PLUSH-ONE-PIECE-SANJI-DEA",
+    "name": "DZNR Collector Plush: One Piece - Sanji (Dead or Alive Edition)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 299.0
+    }
+  },
+  {
+    "id": "DZNR-COLLECTOR-PLUSH-ONE-PIECE-NAMI-DEAD",
+    "name": "DZNR Collector Plush: One Piece - Nami (Dead or Alive Edition)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 299.0
+    }
+  },
+  {
     "id": "NICO-ROBIN-033-O-ROBI-MISPRINT-EB05-033-",
     "name": "Nico Robin (033) (O-Robi Misprint) (EB05-033) - EB05: Extra Booster One Piece Heroines Edition Vol. 2 Foil",
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 265.0
+      "The Big Bang Shop": 325.0
     }
   },
   {
