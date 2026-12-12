@@ -1568,6 +1568,14 @@
     "stores": {}
   },
   {
+    "id": "VINSMOKE-SANJI-ILLUSTRATION-BOX-VOL-9-OP",
+    "name": "Vinsmoke Sanji (Illustration Box Vol.9) (OP10-063) - One Piece Promotion Cards Foil",
+    "set": "OP-10",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
     "id": "SHANKS-ILLUSTRATION-BOX-VOL-10-OP16-006-",
     "name": "Shanks (Illustration Box Vol.10) (OP16-006) - One Piece Promotion Cards Foil",
     "set": "OP-16",
@@ -2245,9 +2253,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 55.0
-    }
+    "stores": {}
   },
   {
     "id": "TRAFALGAR-LAW-CS-26-27-EVENT-PACK-FINALI",
