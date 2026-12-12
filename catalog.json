@@ -817,7 +817,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "Level Up Store": 1130.0
+    }
   },
   {
     "id": "ONE-PIECE-CARD-GAME-CARRYING-ON-HIS-WILL",
@@ -1564,6 +1566,40 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {}
+  },
+  {
+    "id": "SHANKS-ILLUSTRATION-BOX-VOL-10-OP16-006-",
+    "name": "Shanks (Illustration Box Vol.10) (OP16-006) - One Piece Promotion Cards Foil",
+    "set": "OP-16",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
+    "id": "BENN-BECKMAN-ILLUSTRATION-BOX-10-OP16-01",
+    "name": "Benn.Beckman (Illustration Box.10) (OP16-012) - One Piece Promotion Cards Foil",
+    "set": "OP-16",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
+    "id": "CHARLOTTE-PUDDING-ILLUSTRATION-BOX-VOL-9",
+    "name": "Charlotte Pudding (Illustration Box Vol.9) (EB04-034) - One Piece Promotion Cards Foil",
+    "set": "EB-04",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {}
+  },
+  {
+    "id": "DZNR-COLLECTOR-PLUSH-ONE-PIECE-USOPP-DEA",
+    "name": "DZNR Collector Plush: One Piece - Usopp (Dead or Alive Edition)",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 299.0
+    }
   },
   {
     "id": "DZNR-COLLECTOR-PLUSH-ONE-PIECE-SANJI-DEA",
@@ -2363,9 +2399,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 25.0
-    }
+    "stores": {}
   },
   {
     "id": "DON-CARD-GOLD-EXTRA-BOOSTER-ONE-PIECE-HE",
@@ -2618,7 +2652,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 30.0
+      "The Big Bang Shop": 25.0
     }
   },
   {
@@ -2712,7 +2746,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 390.0
+      "The Big Bang Shop": 355.0
     }
   },
   {
@@ -2994,7 +3028,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 365.0
+      "The Big Bang Shop": 315.0
     }
   },
   {
@@ -3022,7 +3056,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 570.0
+      "The Big Bang Shop": 550.0
     }
   },
   {
