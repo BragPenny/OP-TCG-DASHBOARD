@@ -905,9 +905,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "Level Up Store": 199.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-COLLECTABLE-PLUSH-NAMI-NETFLIX",
@@ -2530,7 +2528,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 830.0
+      "The Big Bang Shop": 840.0
     }
   },
   {
@@ -2686,7 +2684,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 3830.0
+      "The Big Bang Shop": 3810.0
     }
   },
   {
