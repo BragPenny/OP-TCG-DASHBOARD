@@ -1632,7 +1632,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 120.0
+      "The Big Bang Shop": 110.0
     }
   },
   {
@@ -2729,9 +2729,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 640.0
-    }
+    "stores": {}
   },
   {
     "id": "SUGAR-ALTERNATE-ART-EB05-034-EXTRA-BOOST",
