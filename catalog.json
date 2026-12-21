@@ -1,5 +1,15 @@
 [
   {
+    "id": "ONE-PIECE-JAPANESE-EB-04-EGGHEAD-CRISIS-",
+    "name": "One Piece Japanese | [EB-04] Egghead Crisis | Booster Pack",
+    "set": "EB-04",
+    "category": "sealed",
+    "globalUsd": 0,
+    "stores": {
+      "Level Up Store": 95.0
+    }
+  },
+  {
     "id": "FUNKO-POP-ONE-PIECE-BON-CLAY-SPECIAL-EDI",
     "name": "FUNKO POP!: One Piece - Bon Clay (Special Edition) (CHASE)",
     "set": "Unknown",
@@ -1625,9 +1635,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 299.0
-    }
+    "stores": {}
   },
   {
     "id": "DZNR-COLLECTOR-PLUSH-ONE-PIECE-NAMI-DEAD",
@@ -1635,9 +1643,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 299.0
-    }
+    "stores": {}
   },
   {
     "id": "NICO-ROBIN-033-O-ROBI-MISPRINT-EB05-033-",
@@ -1645,9 +1651,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 110.0
-    }
+    "stores": {}
   },
   {
     "id": "STEVEN-JOHN-WARD-MEET-THE-ACTOR-DRACULE-",
@@ -1655,9 +1659,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 500.0
-    }
+    "stores": {}
   },
   {
     "id": "MEET-THE-ACTOR-ALEXANDER-MANIATIS-CAPTAI",
@@ -1785,9 +1787,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 349.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-ULTIMATE-LEGENDS-MONKEY-D-LUFF",
@@ -1803,9 +1803,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 129.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-CARD-GAME-THE-BIG-BANG-INFINIT",
@@ -1813,9 +1811,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 300.0
-    }
+    "stores": {}
   },
   {
     "id": "MONKEY-D-LUFFY-OP18-4TH-ANNIVERSARY-WINN",
@@ -1839,9 +1835,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 1099.0
-    }
+    "stores": {}
   },
   {
     "id": "NAMI-HEROINES-BATTLE-VOL-2-EB03-006-ONE-",
@@ -1889,9 +1883,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "BUGGY-CS-26-27-EVENT-PACK-FINALIST-VER-P",
@@ -2067,9 +2059,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "BABY-5-CS-26-27-CELEBRATION-PACK-OP12-11",
@@ -2101,9 +2091,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 20.0
-    }
+    "stores": {}
   },
   {
     "id": "BECAUSE-THE-SIDE-OF-JUSTICE-WILL-BE-WHIC",
@@ -2431,9 +2419,7 @@
     "set": "OP-13",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 1100.0
-    }
+    "stores": {}
   },
   {
     "id": "ALVIDA-SUPER-RARE-ALTERNATE-ART-EB05-021",
@@ -2441,9 +2427,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 250.0
-    }
+    "stores": {}
   },
   {
     "id": "MISS-BUCKINGHAM-STUSSY-SUPER-RARE-ALTERN",
@@ -2467,9 +2451,7 @@
     "set": "OP-15",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 780.0
-    }
+    "stores": {}
   },
   {
     "id": "SHANKS-OP12-008-MINI-CASE-SET-VOL-3-SUNO",
@@ -2525,9 +2507,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 800.0
-    }
+    "stores": {}
   },
   {
     "id": "NICO-ROBIN-010-SUPER-LEADER-ALTERNATE-AR",
@@ -2647,9 +2627,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 20.0
-    }
+    "stores": {}
   },
   {
     "id": "NAMI-OP11-041-ALTERNATE-ART-OP11-041-EXT",
@@ -2681,9 +2659,7 @@
     "set": "OP-14",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 3760.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-THE-DOMINANCE-OF-GOD-OP-18-BOO",
@@ -2691,9 +2667,7 @@
     "set": "OP-18",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 4999.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-EXTRA-BOOSTER-BOX-EB-05-BOOSTE",
@@ -2701,9 +2675,7 @@
     "set": "EB-05",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 5999.0
-    }
+    "stores": {}
   },
   {
     "id": "SHIRAHOSHI-ALTERNATE-ART-EB05-014-EXTRA-",
@@ -2711,9 +2683,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 100.0
-    }
+    "stores": {}
   },
   {
     "id": "REBECCA-ALTERNATE-ART-EB05-018-EXTRA-BOO",
@@ -2721,9 +2691,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 180.0
-    }
+    "stores": {}
   },
   {
     "id": "YAMATO-ALTERNATE-ART-EB05-046-EXTRA-BOOS",
@@ -2739,9 +2707,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 370.0
-    }
+    "stores": {}
   },
   {
     "id": "CAVENDISH-JUDGE-PACK-VOL-8-OP10-045-ONE-",
@@ -3021,9 +2987,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 330.0
-    }
+    "stores": {}
   },
   {
     "id": "PERONA-ALTERNATE-ART-EB05-043-EXTRA-BOOS",
@@ -3039,9 +3003,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 650.0
-    }
+    "stores": {}
   },
   {
     "id": "BOA-HANCOCK-028-ALTERNATE-ART-EB05-028-E",
@@ -3057,9 +3019,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "PERONA-OP14-033-ALTERNATE-ART-OP14-033-E",
@@ -3083,9 +3043,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 150.0
-    }
+    "stores": {}
   },
   {
     "id": "NOJIKO-ALTERNATE-ART-EB05-057-EXTRA-BOOS",
@@ -3141,9 +3099,7 @@
     "set": "OP-17",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 6920.0
-    }
+    "stores": {}
   },
   {
     "id": "VINSMOKE-REIJU-SP-EB05-031-EXTRA-BOOSTER",
@@ -3183,9 +3139,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "SPECIAL-HOLLOW-EB05-049-EXTRA-BOOSTER-ON",
@@ -3201,9 +3155,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "NICO-ROBIN-010-ALTERNATE-ART-EB05-010-EX",
@@ -3315,9 +3267,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "BABY-5-EB05-004-EXTRA-BOOSTER-ONE-PIECE-",
@@ -3325,9 +3275,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "REBECCA-EB05-018-EXTRA-BOOSTER-ONE-PIECE",
@@ -3335,9 +3283,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "PERONA-EB05-043-EXTRA-BOOSTER-ONE-PIECE-",
@@ -3345,9 +3291,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "VINSMOKE-REIJU-EB05-031-EXTRA-BOOSTER-ON",
@@ -3355,9 +3299,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "ATLAS-EB05-050-EXTRA-BOOSTER-ONE-PIECE-H",
@@ -3365,9 +3307,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "PERONA-EXTRA-GRAND-BATTLE-FOR-STORES-FAL",
@@ -3415,9 +3355,7 @@
     "set": "EB-05",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "LUCY-FLAME-FLAME-FRUIT-COLISEUM-OP15-002",
@@ -3497,9 +3435,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "BOA-HANCOCK-EB05-028-EXTRA-BOOSTER-ONE-P",
@@ -3507,9 +3443,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "MONKEY-D-LUFFY-PIRATES-PARTY-2026-VOL-3-",
@@ -3533,9 +3467,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "DON-CARD-OFFICIAL-9-POCKET-BINDER-VOL-1-",
@@ -3583,9 +3515,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "CAMIE-EB05-012-EXTRA-BOOSTER-ONE-PIECE-H",
@@ -3593,9 +3523,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-SPECIAL-GOODS-SET-FORMER-FOUR-",
@@ -3619,9 +3547,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "DON-CARD-HEROINES-SPECIAL-SET-EXTRA-BOOS",
@@ -3709,9 +3635,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "S-H-FIGUARTS-ONE-PIECE-BOA-HANCOCK-MARIN",
@@ -3719,9 +3643,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 1699.0
-    }
+    "stores": {}
   },
   {
     "id": "S-H-FIGUARTS-ONE-PIECE-SABO-REVOLUTIONAR",
@@ -3737,9 +3659,7 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 429.0
-    }
+    "stores": {}
   },
   {
     "id": "DOLL-EB05-002-EXTRA-BOOSTER-ONE-PIECE-HE",
@@ -3747,9 +3667,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 10.0
-    }
+    "stores": {}
   },
   {
     "id": "ONE-PIECE-STRAW-HAT-SHOWDOWN-MINI-FIGURE",
