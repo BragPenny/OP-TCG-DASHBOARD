@@ -1771,7 +1771,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 399.0
+    }
   },
   {
     "id": "ONE-PIECE-SANJI-15-CM-ACTION-FIGURE",
@@ -2671,7 +2673,9 @@
     "set": "OP-18",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 4999.0
+    }
   },
   {
     "id": "ONE-PIECE-EXTRA-BOOSTER-BOX-EB-05-BOOSTE",
@@ -3647,7 +3651,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 1699.0
+    }
   },
   {
     "id": "S-H-FIGUARTS-ONE-PIECE-SABO-REVOLUTIONAR",
