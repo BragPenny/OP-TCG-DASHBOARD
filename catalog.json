@@ -1574,6 +1574,26 @@
     "stores": {}
   },
   {
+    "id": "WHACKOOS-ONE-PIECE-SILLY-FACES-SERIES-PL",
+    "name": "Whackoos: One Piece Silly Faces Series Plush Blind Box",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 359.0
+    }
+  },
+  {
+    "id": "WHACKOOS-ONE-PIECE-PLUSH-SERIES-BLIND-BO",
+    "name": "Whackoos: One Piece Plush Series Blind Box",
+    "set": "Unknown",
+    "category": "singles",
+    "globalUsd": 0,
+    "stores": {
+      "The Big Bang Shop": 399.0
+    }
+  },
+  {
     "id": "MS-WEDNESDAY-ST37-ST38-RELEASE-EVENT-WIN",
     "name": "Ms. Wednesday (ST37 - ST38 Release Event Winner Pack) (OP14-083) - One Piece Promotion Cards Foil",
     "set": "ST-37",
@@ -3669,7 +3689,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 429.0
+    }
   },
   {
     "id": "DOLL-EB05-002-EXTRA-BOOSTER-ONE-PIECE-HE",
@@ -3693,7 +3715,9 @@
     "set": "Unknown",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {}
+    "stores": {
+      "The Big Bang Shop": 399.0
+    }
   },
   {
     "id": "ONE-PIECE-GOING-MERRY-SHIP",
