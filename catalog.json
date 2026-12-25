@@ -2555,9 +2555,7 @@
     "set": "EB-05",
     "category": "singles",
     "globalUsd": 0,
-    "stores": {
-      "The Big Bang Shop": 780.0
-    }
+    "stores": {}
   },
   {
     "id": "NICO-ROBIN-010-SUPER-LEADER-ALTERNATE-AR",
@@ -3170,7 +3168,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 6880.0
+      "The Big Bang Shop": 6830.0
     }
   },
   {
