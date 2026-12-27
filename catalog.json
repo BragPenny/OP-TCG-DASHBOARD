@@ -443,9 +443,7 @@
     "set": "EB-04",
     "category": "sealed",
     "globalUsd": 0,
-    "stores": {
-      "Level Up Store": 2199.0
-    }
+    "stores": {}
   },
   {
     "id": "FUNKO-POP-POCKET-ONE-PIECE-TONY-TONY-CHO",
@@ -2462,7 +2460,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 1030.0
+      "The Big Bang Shop": 1000.0
     }
   },
   {
@@ -2498,7 +2496,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 840.0
+      "The Big Bang Shop": 850.0
     }
   },
   {
@@ -2710,7 +2708,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 3530.0
+      "The Big Bang Shop": 3500.0
     }
   },
   {
@@ -2738,7 +2736,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 100.0
+      "The Big Bang Shop": 90.0
     }
   },
   {
@@ -3064,7 +3062,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 590.0
+      "The Big Bang Shop": 620.0
     }
   },
   {
@@ -3108,7 +3106,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 140.0
+      "The Big Bang Shop": 150.0
     }
   },
   {
@@ -3166,7 +3164,7 @@
     "category": "singles",
     "globalUsd": 0,
     "stores": {
-      "The Big Bang Shop": 6830.0
+      "The Big Bang Shop": 6800.0
     }
   },
   {
